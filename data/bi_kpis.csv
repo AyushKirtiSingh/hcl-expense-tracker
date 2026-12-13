@@ -1,0 +1,15 @@
+kpi_name,kpi_value,unit,notes
+Total Net Spend,2300709.97,Currency,"Sum of all 1,200 transactions including refunds"
+Gross Spend,2313418.18,Currency,Sum of all positive expense transactions (is_refund = 0)
+Total Refunds,12708.21,Currency,Absolute sum of all refund transactions (is_refund = 1)
+Total Annual Budget,2897815.47,Currency,Sum of 72 category-month budget limits
+Budget Utilization %,79.39,Percent,Total Net Spend / Total Annual Budget * 100
+Budget Breach Count,6.00,Count,Category-months with utilization >= 100%
+Budget Warning Count,8.00,Count,Category-months with utilization between 85% and 99.99%
+Budget OK Count,58.00,Count,Category-months with utilization < 85%
+Total Transactions,1200.00,Count,Total cleaned transactions in 2025
+Refund Transaction Count,15.00,Count,Flagged negative-amount reversal entries
+Imputed Category Count,20.00,Count,Blank raw categories imputed via keyword mapping
+Average Transaction Amount,1917.26,Currency,Mean net transaction value
+Peak MoM Spend Growth %,31.97,Percent,Month with highest MoM growth (2025-06)
+Steepest MoM Spend Drop %,-24.39,Percent,Month with steepest MoM drop (2025-05)
